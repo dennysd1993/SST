@@ -1,0 +1,8 @@
+npx : O arquivo C:\Program Files\nodejs\npx.ps1 n�o pode ser carregado porque a execu�o de scripts foi desabilitada 
+neste sistema. Para obter mais informa�es, consulte about_Execution_Policies em 
+https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:1
++ npx -y http-server ./landing_page -p 8080
++ ~~~
+    + CategoryInfo          : ErrodeSeguran�a: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
